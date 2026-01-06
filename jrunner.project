@@ -1,0 +1,9 @@
+{
+    "name": "ramar/lib/cache",
+    "dependencies": {
+        "disk": {
+            "ramar/lib/iter": "DR_iter.jar",
+            "ramar/lib/test": "DR_test.jar"
+        }
+    }
+}
