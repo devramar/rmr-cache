@@ -3,6 +3,7 @@
     "dependencies": {
         "disk": {
             "ramar/lib/iter": "DR_iter.jar",
+            "ramar/lib/json": "DR_json.jar",
             "ramar/lib/test": "DR_test.jar"
         }
     }
