@@ -1,16 +1,20 @@
 package dev.ramar.cache;
 
-import dev.ramar.json.JITJObject;
-import dev.ramar.json.JObject;
-
 import java.io.IOException;
 import java.io.OutputStream;
+
 import java.nio.charset.StandardCharsets;
-import java.nio.file.DirectoryNotEmptyException;
-import java.nio.file.Files;
+
 import java.nio.file.Path;
+import java.nio.file.Files;
 import java.nio.file.StandardOpenOption;
+import java.nio.file.DirectoryNotEmptyException;
+
 import java.util.Optional;
+
+
+import dev.ramar.json.JObject;
+import dev.ramar.json.jit.JITJObject;
 
 public class FileTableSource implements CacheSource<JObject>
 {
